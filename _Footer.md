@@ -11,6 +11,9 @@
 ## Alan Santiago Agudelo Sarmiento: 20222020170
 
 -
+## Natalia Salcedo Parra: 20232020047
+
+![GestorDeEventos](https://github.com/user-attachments/assets/0b8e3809-22d2-491d-90f2-eb4f56dcd6fa)
 
 # DIAGRAMA PAREJAS
 Luis Mario Ramirez Benalcazar, Juan Pablo Giraldo Bohórquez, Alan Santiago Agudelo Sarmiento
