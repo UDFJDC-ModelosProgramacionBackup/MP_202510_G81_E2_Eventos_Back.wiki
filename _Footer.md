@@ -15,7 +15,15 @@
 
 ![GestorDeEventos](https://github.com/user-attachments/assets/0b8e3809-22d2-491d-90f2-eb4f56dcd6fa)
 
+## David Santiago Aldana González: 20222020158
+
+![Santiago_UML_Diagram](https://github.com/user-attachments/assets/c7763b28-60a8-4ad5-a113-a66ba8f4c394)
+
 # DIAGRAMA PAREJAS
 Luis Mario Ramirez Benalcazar, Juan Pablo Giraldo Bohórquez, Alan Santiago Agudelo Sarmiento
 
 ![image](https://github.com/user-attachments/assets/e1f40d59-ca9f-4439-b0e1-57d3f9d10173)
+
+David Santiago Aldana González, Natalia Salcedo
+
+![Couples_UML](https://github.com/user-attachments/assets/25f9b0ec-ced3-4561-bbdd-fc231305e759)
