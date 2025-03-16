@@ -24,6 +24,6 @@ Luis Mario Ramirez Benalcazar, Juan Pablo Giraldo Bohórquez, Alan Santiago Agud
 
 ![image](https://github.com/user-attachments/assets/e1f40d59-ca9f-4439-b0e1-57d3f9d10173)
 
-David Santiago Aldana González, Natalia Salcedo
+David Santiago Aldana González, Natalia Salcedo Parra
 
 ![Couples_UML](https://github.com/user-attachments/assets/25f9b0ec-ced3-4561-bbdd-fc231305e759)
