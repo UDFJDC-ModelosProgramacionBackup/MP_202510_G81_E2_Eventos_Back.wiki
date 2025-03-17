@@ -38,7 +38,7 @@
 # GLOSARIO Y PREGUNTAS SOBRE EL PROYECTO
 [Glosario de Términos y Preguntas del Proyecto.pdf](https://github.com/user-attachments/files/19277379/Glosario.de.Terminos.y.Preguntas.del.Proyecto.pdf)
 
-#LANZAMIENTO DEL PROYECTO
+# LANZAMIENTO DEL PROYECTO
 
 [Reglas del Grupo de Trabajo.pdf](https://github.com/user-attachments/files/19277444/Reglas.del.Grupo.de.Trabajo.pdf)
 
