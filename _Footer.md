@@ -28,3 +28,16 @@
 ## David Santiago Aldana González, Natalia Salcedo Parra
 
 ![Couples_UML](https://github.com/user-attachments/assets/25f9b0ec-ced3-4561-bbdd-fc231305e759)
+
+
+# DIAGRAMA DEL GRUPO DE TRABAJO
+
+![Events_UML](https://github.com/user-attachments/assets/3c2c676d-c9e5-4e13-a0c1-62321cc82ea4)
+
+
+# GLOSARIO Y PREGUNTAS SOBRE EL PROYECTO
+[Glosario de Términos y Preguntas del Proyecto.pdf](https://github.com/user-attachments/files/19277379/Glosario.de.Terminos.y.Preguntas.del.Proyecto.pdf)
+
+#LANZAMIENTO DEL PROYECTO
+[Reglas del Grupo de Trabajo.pdf](https://github.com/user-attachments/files/19277444/Reglas.del.Grupo.de.Trabajo.pdf)
+
